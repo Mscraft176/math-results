@@ -1,6 +1,4 @@
-# Geometric Analysis Drafts
+# Mathematical Results
 
-- [Bi-Lipschitz Stability of Alexandrov Spaces](Perelman-stability-VI.pdf): A proposed quantitative bi-Lipschitz version of Perelman’s stability claim, including spaces with boundary.
-- [Unbounded Second Betti Numbers under Two-Sided Ricci Bounds](Ricci-Betti-Finite.pdf): A proposed counterexample to Cheeger–Naber’s Question 9.3 in each dimension at least six.
-
-These are research drafts and have not undergone external peer review.
+1. [Bi-Lipschitz stability of Alexandrov spaces](perelman-stability/): A proposed quantitative form of Perelman’s stability claim in arbitrary dimension, including spaces with boundary.
+2. [Unbounded second Betti numbers under two-sided Ricci bounds](cheeger-naber-ricci-betti/): A proposed negative answer to Cheeger–Naber’s Question 9.3 in every dimension at least six.
